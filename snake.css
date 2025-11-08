@@ -1,0 +1,28 @@
+    body {
+      background: #0f0f0f;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    canvas {
+      background: #111;
+      border: 3px solid limegreen;
+      margin-top: 10px;
+    }
+
+    select, button {
+      padding: 6px 10px;
+      margin: 5px;
+      border-radius: 6px;
+      border: none;
+      background-color: limegreen;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }

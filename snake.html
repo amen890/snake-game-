@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game v2</title>
+<link rel="stylesheet" href="snake.css">
+</head>
+<body>
+  <h1>🐍 Snake Game</h1>
+  <div>
+    <label for="speed">Difficulty:</label>
+    <select id="speed">
+      <option value="150">Easy</option>
+      <option value="100" selected>Medium</option>
+      <option value="70">Hard</option>
+    </select>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+  <p id="scoreDisplay">Score: 0 | High Score: 0</p>
+
+  <script src="snake.js">
+
+  </script>
+</body>
+</html>
